@@ -1,0 +1,30 @@
+# --- Python / Jupyter ---------------------------------------------------------
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# --- OS / editor --------------------------------------------------------------
+.DS_Store
+Thumbs.db
+*.code-workspace.bak
+
+# --- Large or local-only files ------------------------------------------------
+# Zipped copies of vehicle folders (Steelhead.zip is ~124 MB, over GitHub's 100 MB limit)
+*.zip
+# OpenRocket backup files
+*.ork.bak
+
+# --- Analysis outputs ---------------------------------------------------------
+# Monte Carlo summaries/reports/logs, sweeps, OpenRocket comparisons, loads inputs, plots.
+# The scripts recreate results/ when they run. Only model code and model input data are tracked.
+**/results/
+**/archive/*.csv
+*.png
+
+# --- Notebooks: kept out of the repo for now (they stay in the team folder) -----
+*.ipynb
+# Inputs only the notebooks read
+Sockeye/data/2026-2027 IREC Rocket Info Tracker.xlsx
+openrocket/10.26.26 Steelhead Assembly.ork

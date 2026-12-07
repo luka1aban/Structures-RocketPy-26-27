@@ -1,0 +1,3 @@
+# Superseded 2026-11-29: each vehicle now has its own environment.
+#   Sockeye/requirements.txt    Steelhead/requirements.txt
+# Set up with:  bash setup_venv.sh sockeye | steelhead | all

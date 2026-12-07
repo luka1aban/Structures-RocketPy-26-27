@@ -1,0 +1,34 @@
+component,tracker_row,group,mass_lb,mass_col,x_fwd_in,x_aft_in,shape,radius_in,station_source
+Nosecone (cone),Nosecone,rocket,2.2,allocated,0,24,nose,,layout
+Nosecone (shoulder),Nosecone,rocket,0.5,allocated,24,30,shell,3.03,layout
+Parachute,Parachute,rocket,2.0,allocated,15,29,solid,,layout
+Rigging + Shock cord,Rigging + Shock cord,rocket,2.0,allocated,29,32,solid,,layout
+Coupler,Coupler,rocket,2.0,allocated,24,34,shell,2.96,layout
+Bulkhead,Bulkhead,rocket,0.5,allocated,32.5,33,solid,,layout
+Electronics,Electronics,rocket,0.5,allocated,33,37,solid,,layout
+"Sled, rods, hardware","Sled, rods, hardware",rocket,1.5,allocated,33,37,solid,,layout
+Body Tube,Body Tube,rocket,2.4,allocated,30,54,shell,3.03,layout
+Cameras,Cameras,rocket,0.02,used,38.5,42,solid,,layout
+Video Battery,Video Battery,rocket,0.8,used,38.5,42,solid,,layout
+Camera Bay Mechanical,Camera Bay Mechanical,rocket,0.46,used,38.5,42,solid,,layout
+Video Electronics,Video Electronics,rocket,0.11,used,38.5,42,solid,,layout
+CubeSAT,CubeSAT,rocket,5.0,allocated,42,49.9,solid,,layout
+Telemetry Electronics,Telemetry Electronics,rocket,0.2,allocated,50.42,50.92,solid,,layout
+Airbrakes FWD Bulkhead,Airbrakes FWD Bulkhead,rocket,1.5,used,51,51.5,solid,,layout
+Airbrakes Spars,Airbrakes Spars,rocket,1.6,used,51,63,solid,,layout
+Airbrakes adapter + PCB,Airbrakes adapter + PCB,rocket,0.5,allocated,52,54,solid,,layout
+Airbrakes Batteries,Airbrakes Batteries,rocket,2.3,used,52,54,solid,,layout
+Airbrakes Battery Mounts,Airbrakes Battery Mounts,rocket,0.3,allocated,52,54,solid,,layout
+Airbrakes Motor + Motor Coupler,Airbrakes Motor + Motor Coupler,rocket,0.97,used,52,54,solid,,layout
+Airbrakes Mechanical,Airbrakes Mechanical,rocket,1.85,used,55.7,62,solid,,layout
+Airbrakes AFT Bulkhead,Airbrakes AFT Bulkhead,rocket,1.33,used,62.5,63,solid,,layout
+Fin Can,Fin Can,rocket,3.7,allocated,60,113,shell,3.03,layout
+Fins,Fins,rocket,5.8,allocated,101.5,112.5,fins,,layout
+Forward Closure,Forward Closure,motor,2.5,used,65,67,solid,2.9,PLACEHOLDER
+Casing,Casing,motor,21.0,used,65,113,shell,2.95,layout
+Liner,Liner,motor,3.0,used,65,113,shell,2.85,PLACEHOLDER
+Casting Tube,Casting Tube,motor,2.0,used,67,111,shell,2.8,PLACEHOLDER
+Nozzle,Nozzle,motor,3.26,used,109,115,solid,2.5,PLACEHOLDER
+Aft Closure,Aft Closure,motor,4.0,used,113,115,solid,2.9,layout
+Bolts,Bolts,motor,0.2,used,113,113,point,,PLACEHOLDER
+Propellant,Propellant,propellant,42.15,used,67,111,solid,2.75,PLACEHOLDER

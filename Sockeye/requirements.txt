@@ -1,0 +1,13 @@
+# Sockeye (IREC solid) RocketPy environment.
+# Direct dependencies only, pinned to the versions verified working on 2026-11-29
+# (root SARP Structures/.venv, Python 3.14). setup_venv.sh writes the full
+# resolved set to requirements.lock.txt after the first install; teammates
+# install from the lock so everyone runs identical versions.
+# Upgrade deliberately: bump a pin here, delete the lock, re-run setup, re-run smoke test.
+rocketpy==1.13.0
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+ipykernel==7.4.0        # VS Code / Jupyter kernel for notebooks/
+multiprocess==0.70.19   # mc_wind_aoa.py --parallel
+openpyxl==3.1.5         # notebooks read the IREC loads workbook

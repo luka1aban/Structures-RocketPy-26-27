@@ -1,0 +1,10 @@
+{
+    "folders": [
+        { "name": "Sockeye (IREC)", "path": "Sockeye" },
+        { "name": "Steelhead (FAR)", "path": "Steelhead" },
+        { "name": "RocketPy (shared scripts)", "path": "." }
+    ],
+    "settings": {
+        "files.exclude": { "**/__pycache__": true, "**/.venv": true, "**/.DS_Store": true }
+    }
+}

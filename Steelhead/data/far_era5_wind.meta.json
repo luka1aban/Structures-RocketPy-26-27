@@ -1,0 +1,31 @@
+{
+  "source": "ERA5 via Open-Meteo historical weather API (CC BY 4.0)",
+  "api": "https://archive-api.open-meteo.com/v1/archive",
+  "downloaded": "2026-11-22T17:05:52",
+  "grid_latitude": 35.25,
+  "grid_longitude": -117.75,
+  "dem_elevation_m": 622.0,
+  "settings": {
+    "latitude": 35.34723084964506,
+    "longitude": -117.81006429132387,
+    "launch_date": [
+      6,
+      1
+    ],
+    "day_window": 7,
+    "years": [
+      2005,
+      2025
+    ],
+    "launch_hours_local": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "timezone": "America/Los_Angeles"
+  },
+  "n_hours": 1890
+}
